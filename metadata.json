@@ -1,0 +1,6 @@
+{
+  "name": "Rakib's Agent",
+  "description": "Sleek dark-themed voice command and step-by-step workflow automation console with status tracking and native Android Accessibility integration notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
